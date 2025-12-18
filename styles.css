@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  display: block;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  font-size: larger;
+  height: 3rem;
+}
+
+.navbar li a {
+  text-decoration: none;
+  color: black;
+}
+.navbar li a:hover {
+  color: #007bff;
+}
+.about h1 {
+  margin-left: 350px;
+}
+.about p {
+  font-size: large;
+}
+.facebook {
+  margin-left: 100px;
+}
+.log2 {
+  height: 350px;
+  width: 275px;
+}
+footer a {
+  justify-content: space-between;
+}

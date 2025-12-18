@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - ProClean</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="index" href="index.html" />
+    <link rel="services" href="services.html" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Why Choose US?</h1>
+      <ul>
+        <li>Professional and Experienced Staff</li>
+        <li>High-Quality Equipment and Supplies</li>
+        <li>Customized Cleaning Plans</li>
+        <li>Competitive Pricing</li>
+        <li>Timely and Reliable Service</li>
+        <li>Customer Satisfaction Guaranteed</li>
+      </ul>
+      <h2>Basic All In-One Services</h2>
+      <ul>
+        <li>Residential Cleaning-Price based on size.</li>
+        <li>Commercial Cleaning-Price based on size.</li>
+        <li>Deep Cleaning-$250 to $1,000 A Day</li>
+        <li>Carpet Cleaning-$250 to $1,000</li>
+        <li>Move-In/Move-Out Cleaning-$150 to $500</li>
+        <li>Window Cleaning-$8 to $20 per window</li>
+        <li>Pre/Post Construction Cleaning-Price based on size.</li>
+      </ul>
+      <h2>Add on Rooms and Appliances</h2>
+      <ul>
+        <li>Living Room Cleaning $25-$40</li>
+        <li>Bedroom $25-$50</li>
+        <li>Bathroom $50-$100</li>
+        <li>Kitchen $25-$60</li>
+        <li>Office $15-$40</li>
+        <li>Foyer $15-$30</li>
+        <li>Dinning Room $25-$60</li>
+        <li>Laundry Room $15-$30</li>
+        <li>Fridge Cleaning $25-$70</li>
+        <li>oven Cleaning $25-$50</li>
+        <li>Dish Washer $10-$40</li>
+      </ul>
+    </main>
+    <div class="scheduler">
+      <h3>Schedule Your Cleaning Service</h3>
+      <form action="/schedule" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required />
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time" required />
+        <label for="service">Service:</label>
+        <select id="service" name="service" required>
+          <option value="residential">Residential Cleaning</option>
+          <option value="commercial">Commercial Cleaning</option>
+          <option value="deep">Deep Cleaning</option>
+          <option value="carpet">Carpet Cleaning</option>
+          <option value="move-in">Move-In/Move-Out Cleaning</option>
+          <option value="window">Window Cleaning</option>
+          <option value="construction">Pre/Post Construction Cleaning</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <footer>
+      <p>&copy; 2025 ProClean. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
